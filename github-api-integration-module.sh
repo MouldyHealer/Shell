@@ -1,7 +1,7 @@
 #!/bin/bash
 ################################
 # Author: Abhishek
-# Version: v1
+# Version: v1.M
 #
 #
 #
@@ -9,6 +9,7 @@
 # Usage:
 #   Please provide your github token and rest api to the script as input
 #
+# Added a new comment 
 #
 ################################
 
